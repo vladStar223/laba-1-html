@@ -5,142 +5,157 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Компьютерные игры — Вариант 61</title>
-    <link rel="stylesheet" href="style.css">
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <script src="js/bootstrap.bundle.min.js"></script>
   </head>
 
   <body>
     <header>
-      <nav class="menu" aria-label="Основное меню">
-        <a class="menu-item active" href="index.html" aria-current="page">Главная</a>
-        <a class="menu-item" href="game.html">Ведьмак 3</a>
-        <a class="menu-item" href="table.html">Таблица игр</a>
+      <nav class="navbar navbar-expand-md" aria-label="Основное меню">
+        <div class="container">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#main-menu"
+            aria-controls="main-menu" aria-expanded="false" aria-label="Переключить основное меню">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-center" id="main-menu">
+            <ul class="navbar-nav nav-pills align-items-start gap-1 gap-md-3 pt-2 pt-md-0">
+              <li class="nav-item"><a class="nav-link active text-white px-3" href="index.html" aria-current="page">Главная</a></li>
+              <li class="nav-item"><a class="nav-link px-3" href="game.html">Ведьмак 3</a></li>
+              <li class="nav-item"><a class="nav-link px-3" href="table.html">Таблица игр</a></li>
+            </ul>
+          </div>
+        </div>
       </nav>
-      <div class="logo">
-        <h1 class="logo-text">Компьютерные игры</h1>
+      <div class="bg-primary text-white px-3 py-2">
+        <h1 class="h5 mb-0">Компьютерные игры</h1>
       </div>
     </header>
 
-    <main>
-      <div class="gallery">
-        <div class="gallery-item">
-          <img src="images/witcher3.jpg" alt="Ведьмак 3: Дикая Охота">
-        </div>
-        <div class="gallery-item-wide">
-          <img src="images/witcher3_gameplay.jpg" alt="Геймплей Ведьмак 3">
-        </div>
-        <div class="gallery-item">
-          <img src="images/halflife2.jpg" alt="Half-Life 2">
-        </div>
-      </div>
-
-      <div class="circle-gallery">
-        <div class="circle-gallery-item">
-          <div class="circle-gallery-img">
-            <img src="images/cyberpunk.jpg" alt="Иконка Cyberpunk 2077">
-          </div>
-          <h2 class="circle-gallery-title">Cyberpunk 2077</h2>
-          <div class="circle-gallery-text">Мрачный мегаполис далекого технологичного будущего.</div>
-          <a class="circle-gallery-button" href="table.html">Подробнее</a>
-        </div>
-        <div class="circle-gallery-item">
-          <div class="circle-gallery-img">
-            <img src="images/eldenring.jpg" alt="Иконка Elden Ring">
-          </div>
-          <h2 class="circle-gallery-title">Elden Ring</h2>
-          <div class="circle-gallery-text">Великое приключение в Междуземье ждет.</div>
-          <a class="circle-gallery-button" href="table.html">Подробнее</a>
-        </div>
-        <div class="circle-gallery-item">
-          <div class="circle-gallery-img">
-            <img src="images/skyrim.jpg" alt="Иконка Skyrim">
-          </div>
-          <h2 class="circle-gallery-title">Skyrim</h2>
-          <div class="circle-gallery-text">Легендарная северная ролевая игра десятилетия.</div>
-          <a class="circle-gallery-button" href="table.html">Подробнее</a>
-        </div>
-        <div class="circle-gallery-item">
-          <div class="circle-gallery-img">
-            <img src="images/gta5.jpg" alt="Иконка GTA V">
-          </div>
-          <h2 class="circle-gallery-title">GTA V</h2>
-          <div class="circle-gallery-text">Огромный открытый мир солнечного Лос-Сантоса.</div>
-          <a class="circle-gallery-button" href="table.html">Подробнее</a>
-        </div>
-      </div>
-
-      <div class="cards-horizontal">
-        <div class="card-horizontal">
-          <div class="card-media card-media-horizontal">
-            <div class="card-img">
-              <img src="images/history_retro.jpg" alt="Ретро-игры и классические приставки">
-            </div>
-          </div>
-          <div class="card-header">
-            <h2 class="card-title">Ретро-игры</h2>
-          </div>
-          <div class="card-body">
-            <div class="card-text">
-              Классические консольные игры заложили основу всей современной индустрии. Они доказали, что интерактивные миры способны увлекать миллионы людей на долгие годы.
-            </div>
-            <a class="card-button" href="https://en.wikipedia.org/wiki/History_of_video_games">Подробнее</a>
+    <main class="container-fluid px-md-5 py-3">
+      <div class="row g-2 mb-4">
+        <div class="col-6 col-md-3">
+          <div class="ratio ratio-16x9 h-100">
+            <img class="object-fit-contain rounded bg-body-tertiary" src="images/witcher3.jpg" alt="Ведьмак 3: Дикая Охота">
           </div>
         </div>
-        <div class="card-horizontal">
-          <div class="card-header">
-            <h2 class="card-title">Игровые движки</h2>
+        <div class="col-12 col-md-6 order-first order-md-0">
+          <div class="ratio ratio-21x9 h-100">
+            <img class="object-fit-cover rounded" src="images/witcher3_gameplay.jpg" alt="Геймплей Ведьмак 3">
           </div>
-          <div class="card-body">
-            <div class="card-text">
-              Современные движки позволяют создавать невероятно фотореалистичную графику. Они объединяют физику, продвинутый звук и гибкие инструменты для разработчиков.
-            </div>
-            <a class="card-button card-button-right" href="https://en.wikipedia.org/wiki/Game_engine">Подробнее</a>
-          </div>
-          <div class="card-media card-media-horizontal">
-            <div class="card-img">
-              <img src="images/engines.jpg" alt="Игровые графические движки">
-            </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="ratio ratio-16x9 h-100">
+            <img class="object-fit-contain rounded bg-body-tertiary" src="images/halflife2.jpg" alt="Half-Life 2">
           </div>
         </div>
       </div>
 
-      <div class="cards-vertical">
-        <div class="card-vertical">
-          <div class="card-header">
-            <h2 class="card-title">Half-Life 2</h2>
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3 mb-4">
+        <div class="col d-flex flex-column align-items-center text-center">
+          <div class="mb-2">
+            <img class="rounded-circle object-fit-cover" width="96" height="96" src="images/cyberpunk.jpg" alt="Иконка Cyberpunk 2077">
           </div>
-          <div class="card-body">
-            <div class="card-text">
-              Культовый научно-фантастический шутер совершил революцию в игровой физике. Гордон Фримен ведет отчаянную борьбу за будущее Земли против жестокого Альянса.
-            </div>
-          </div>
-          <div class="card-media">
-            <div class="card-img card-img-vertical">
-              <img src="images/halflife2.jpg" alt="Постер Half-Life 2">
-            </div>
-          </div>
-          <a class="card-button card-button-right" href="https://www.half-life.com/en/halflife2/">Подробнее</a>
+          <h2 class="h5">Cyberpunk 2077</h2>
+          <p class="small mb-2">Мрачный мегаполис далекого технологичного будущего.</p>
+          <a class="btn btn-primary btn-sm mt-auto" href="table.html">Подробнее</a>
         </div>
-        <div class="card-vertical">
-          <div class="card-header">
-            <h2 class="card-title">Ведьмак 3</h2>
+        <div class="col d-flex flex-column align-items-center text-center">
+          <div class="mb-2">
+            <img class="rounded-circle object-fit-cover" width="96" height="96" src="images/eldenring.jpg" alt="Иконка Elden Ring">
           </div>
-          <div class="card-body">
-            <div class="card-text">
-              Грандиозная ролевая сага рассказывает о странствиях ведьмака Геральта. Игроков ждет мрачный открытый мир, глубокий взрослый сюжет и незабываемые персонажи.
+          <h2 class="h5">Elden Ring</h2>
+          <p class="small mb-2">Великое приключение в Междуземье ждет.</p>
+          <a class="btn btn-primary btn-sm mt-auto" href="table.html">Подробнее</a>
+        </div>
+        <div class="col d-flex flex-column align-items-center text-center">
+          <div class="mb-2">
+            <img class="rounded-circle object-fit-cover" width="96" height="96" src="images/skyrim.jpg" alt="Иконка Skyrim">
+          </div>
+          <h2 class="h5">Skyrim</h2>
+          <p class="small mb-2">Легендарная северная ролевая игра десятилетия.</p>
+          <a class="btn btn-primary btn-sm mt-auto" href="table.html">Подробнее</a>
+        </div>
+        <div class="col d-flex flex-column align-items-center text-center">
+          <div class="mb-2">
+            <img class="rounded-circle object-fit-cover" width="96" height="96" src="images/gta5.jpg" alt="Иконка GTA V">
+          </div>
+          <h2 class="h5">GTA V</h2>
+          <p class="small mb-2">Огромный открытый мир солнечного Лос-Сантоса.</p>
+          <a class="btn btn-primary btn-sm mt-auto" href="table.html">Подробнее</a>
+        </div>
+      </div>
+
+      <div class="col-lg-8 col-xl-6 mx-auto vstack gap-2 mb-3">
+        <article class="card rounded-4 bg-danger-subtle border-0 overflow-hidden">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <div class="ratio ratio-16x9 h-100">
+                <img class="object-fit-cover" src="images/history_retro.jpg" alt="Ретро-игры и классические приставки">
+              </div>
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h2 class="card-title h5">Ретро-игры</h2>
+                <p class="card-text">Классические консольные игры заложили основу всей современной индустрии. Они доказали, что интерактивные миры способны увлекать миллионы людей на долгие годы.</p>
+                <a class="link-dark small" href="https://en.wikipedia.org/wiki/History_of_video_games">Подробнее</a>
+              </div>
             </div>
           </div>
-          <div class="card-media card-media-first">
-            <div class="card-img card-img-vertical">
-              <img src="images/witcher3.jpg" alt="Постер Ведьмак 3">
+        </article>
+        <article class="card rounded-4 bg-danger-subtle border-0 overflow-hidden">
+          <div class="row g-0">
+            <div class="col-md-4 order-md-last">
+              <div class="ratio ratio-16x9 h-100">
+                <img class="object-fit-cover" src="images/engines.jpg" alt="Игровые графические движки">
+              </div>
+            </div>
+            <div class="col-md-8">
+              <div class="card-body">
+                <h2 class="card-title h5">Игровые движки</h2>
+                <p class="card-text">Современные движки позволяют создавать невероятно фотореалистичную графику. Они объединяют физику, продвинутый звук и гибкие инструменты для разработчиков.</p>
+                <div class="text-end">
+                  <a class="link-dark small" href="https://en.wikipedia.org/wiki/Game_engine">Подробнее</a>
+                </div>
+              </div>
             </div>
           </div>
-          <a class="card-button" href="game.html">Подробнее</a>
+        </article>
+      </div>
+
+      <div class="row justify-content-around gy-3">
+        <div class="col-12 col-md-5">
+          <article class="card h-100 rounded-4 bg-secondary-subtle border-0 p-3">
+            <div class="card-body px-2 pt-0">
+              <h2 class="card-title h5 text-center">Half-Life 2</h2>
+              <p class="card-text">Культовый научно-фантастический шутер совершил революцию в игровой физике. Гордон Фримен ведет отчаянную борьбу за будущее Земли против жестокого Альянса.</p>
+            </div>
+            <div class="ratio ratio-21x9">
+              <img class="object-fit-cover rounded-4" src="images/halflife2.jpg" alt="Постер Half-Life 2">
+            </div>
+            <div class="pt-2 text-end">
+              <a class="link-dark small" href="https://www.half-life.com/en/halflife2/">Подробнее</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-12 col-md-5">
+          <article class="card h-100 rounded-4 bg-secondary-subtle border-0 p-3">
+            <div class="ratio ratio-21x9">
+              <img class="object-fit-cover rounded-4" src="images/witcher3.jpg" alt="Постер Ведьмак 3">
+            </div>
+            <div class="card-body px-2">
+              <h2 class="card-title h5 text-center">Ведьмак 3</h2>
+              <p class="card-text">Грандиозная ролевая сага рассказывает о странствиях ведьмака Геральта. Игроков ждет мрачный открытый мир, глубокий взрослый сюжет и незабываемые персонажи.</p>
+            </div>
+            <div class="pt-2">
+              <a class="link-dark small" href="game.html">Подробнее</a>
+            </div>
+          </article>
         </div>
       </div>
     </main>
 
-    <footer class="site-footer">
-      <p>2026 · Б9124-09.03.04 · Колмогорцев В. Д.</p>
+    <footer class="border-top text-center text-body-secondary py-3">
+      <p class="container mb-0">2026 · Б9124-09.03.04 · Колмогорцев В. Д.</p>
     </footer>
   </body>
 </html>
